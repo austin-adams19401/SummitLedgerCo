@@ -1,0 +1,14 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Adams;Austin;;;
+FN:Austin Adams
+ORG:Summit Ledger Co.
+TITLE:Bookkeeper
+TEL;TYPE=CELL:+14359944943
+EMAIL;TYPE=INTERNET:summit.ledger.books@gmail.com
+URL;TYPE=WORK:https://summitledgerco.netlify.app/
+URL;TYPE=OTHER;X-LABEL=Clarity Call:https://calendly.com/summit-ledger-books/clarity-call
+URL;TYPE=PROFILE:https://www.linkedin.com/in/austinadamsbooks/
+REV:20260216T161144Z
+UID:372ce681-0019-484d-964e-9017524905c2
+END:VCARD
